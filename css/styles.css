@@ -324,10 +324,13 @@ p {
 }
 
 .section-snail {
-  background:
-    linear-gradient(180deg, rgba(255, 250, 245, 0.92), rgba(255, 255, 255, 0.94)),
-    url("/images/bg_schnecke.png") left top / 280px no-repeat,
-    url("/images/bg_schnecke2.png") right bottom / 260px no-repeat;
+  background-color: #fff8f2;
+  background-image:
+    url("/images/bg_schnecke.png"),
+    url("/images/bg_schnecke2.png");
+  background-position: left -20px top 10%, right -30px bottom 5%;
+  background-size: 320px, 300px;
+  background-repeat: no-repeat, no-repeat;
 }
 
 .centered {

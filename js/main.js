@@ -35,7 +35,7 @@ function renderHeader() {
       <nav id="primary-nav" class="primary-nav" aria-label="Hauptnavigation">
         ${navLink('/', 'Home')}
         <div class="nav-item has-dropdown">
-          <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">Angebote</button>
+          <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">SOMA Yoga &amp; Services</button>
           <div class="dropdown">
             ${navLink('/angebote/', 'Alle Angebote')}
             ${navLink('/yoga-kurs/', 'Yoga Kurs Freiburg')}
@@ -45,7 +45,7 @@ function renderHeader() {
           </div>
         </div>
         <div class="nav-item has-dropdown">
-          <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">Über mich</button>
+          <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">Soma Yoga &amp; Therapie Freiburg</button>
           <div class="dropdown">
             ${navLink('/ueber-mich/', 'Soma Yoga &amp; Therapie')}
             ${navLink('/galerie/', 'Galerie')}
@@ -96,31 +96,30 @@ function renderFooter() {
     <section class="info-band">
       <div class="container info-grid">
         <div>
-          <h3>Standort</h3>
-          <p>Rosastr. 9<br />79098 Freiburg</p>
-          <p class="muted">Zudem: Hauptstr. 150b<br />77830 Bühlertal</p>
+          <h3>Praxis Location</h3>
+          <p>Rosastr. 9<br />79098 Freiburg im Breisgau</p>
         </div>
         <div>
           <h3>Öffnungszeiten</h3>
-          <p>Mittwoch 14:30–19:30<br />Donnerstag 10:30–18:30</p>
-          <p class="muted">Termine nach Vereinbarung</p>
+          <p>Mittwoch 14:30 – 19:30<br />Donnerstag 10:30 – 18:30</p>
         </div>
         <div>
           <h3>Kontakt</h3>
-          <p><a href="tel:+491772809774">0177 2809774</a><br />
+          <p>Melde dich gerne unter:<br />
+          Nutze den Button „Kontakt“<br />
           <a href="mailto:soma.yogaundtherapie@gmail.com">soma.yogaundtherapie@gmail.com</a></p>
         </div>
         <div class="info-cta">
-          <a class="btn btn-primary" href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer">Termin buchen</a>
+          <a class="btn btn-navy" href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer">Termin buchen</a>
         </div>
       </div>
     </section>
     <div class="footer-bottom">
       <div class="container footer-row">
-        <p>© ${new Date().getFullYear()} Soma Yoga und Therapie – Julia Simonelli</p>
+        <p>All Rights Reserved · ${new Date().getFullYear()} © Soma Yoga &amp; Therapie</p>
         <div class="footer-links">
-          <a href="https://www.instagram.com/soma.yogaundtherapie/" target="_blank" rel="noopener noreferrer">Instagram</a>
           <a href="https://www.linkedin.com/in/julia-simonelli-599540301/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.instagram.com/soma.yogaundtherapie/" target="_blank" rel="noopener noreferrer">Instagram</a>
           <a href="/datenschutz/">Datenschutz</a>
           <a href="/impressum/">Impressum</a>
         </div>

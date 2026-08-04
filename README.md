@@ -1,6 +1,6 @@
 # Soma Yoga und Therapie – Website Rebuild
 
-Verbesserter Neuaufbau der Praxis-Website von [somayogaundtherapie.de](https://www.somayogaundtherapie.de/).
+Verbesserter Neuaufbau von [somayogaundtherapie.de](https://www.somayogaundtherapie.de/).
 
 ## Lokal starten
 
@@ -9,23 +9,15 @@ npm install
 npm run dev
 ```
 
-Danach öffnen: **http://localhost:5173/**
+Öffnen: **http://localhost:5173/**
 
-## Verbesserungen gegenüber dem Original
+Fallback (statisch): **http://localhost:8080/**
 
-- Tippfehler behoben (z. B. Kundenrezensionen, praktizieren, richtige Adresse)
-- Kaputte Links und „copy“-Slugs bereinigt
-- Kontakt-CTA funktioniert wieder
-- Einheitliche deutsche UI (kein englisches Cookie-Banner)
-- Konsistente Adresse in Impressum & Datenschutz (Rosastr. 9)
+## Fixes gegenüber dem Original
+
+- Tippfehler (Kundenrezensionen, praktizieren, …)
+- Kaputte Links / CTAs repariert
+- Saubere Slugs statt `*-copy`
+- Deutsches Cookie-Banner
+- Einheitliche Adresse in Impressum & Datenschutz
 - Stock-Testimonial-Fotos entfernt
-- Klare Angebotsstruktur und Preise (`/à` → `/`)
-
-## Seiten
-
-- `/` Home
-- `/angebote/` Services & Preise
-- `/yoga-kurs/` `/yogatherapie/` `/eltern-kind-yoga/` `/psychotherapie/`
-- `/ueber-mich/` `/galerie/` `/blog/`
-- `/kontakt/` `/newsletter/`
-- `/impressum/` `/datenschutz/`

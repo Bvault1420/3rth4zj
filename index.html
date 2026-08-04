@@ -21,9 +21,8 @@
     <header id="site-header" class="site-header"></header>
 
     <main>
-      <!-- Hero: centered watercolor like live site -->
       <section class="hero-home">
-        <div class="container">
+        <div class="container reveal">
           <h1>Deine Psychotherapie in der Nähe</h1>
           <p class="subhead">Soma Yoga und Therapie – Praxis für Psychotherapie und Yoga</p>
           <div class="hero-actions">
@@ -33,9 +32,8 @@
         </div>
       </section>
 
-      <!-- Intro quote + copy -->
       <section class="section section-white">
-        <div class="container centered intro-copy">
+        <div class="container centered intro-copy reveal">
           <h2 class="quote-lg">„Körperpsychotherapie in Freiburg – wenn Worte allein nicht reichen.“</h2>
           <p class="quote-sm">„Psychotherapie und Körperarbeit – Unterstützung bei Stress, Angst und Krisen“</p>
           <p>
@@ -53,87 +51,113 @@
             <a class="btn btn-orange" href="/kontakt/">Unverbindlichen Kontakt</a>
             <a class="btn btn-orange" href="/ueber-mich/">Mehr zu Soma Yoga &amp; Therapie</a>
           </div>
-
           <div class="photo-strip">
-            <img src="/images/offer_waage.jpg" alt="Yoga Hands-on Begleitung" />
-            <img src="/images/offer_psych.jpg" alt="Psychologische Beratung" />
-            <img src="/images/offer_schulter.jpg" alt="Schulterdehnung in der Körpertherapie" />
-            <img src="/images/offer_kindesstellung.jpg" alt="Yogatherapie Stellung des Kindes" />
+            <img src="/images/offer_waage.jpg" alt="Yoga Hands-on Begleitung" loading="lazy" />
+            <img src="/images/offer_psych.jpg" alt="Psychologische Beratung" loading="lazy" />
+            <img src="/images/offer_schulter.jpg" alt="Schulterdehnung in der Körpertherapie" loading="lazy" />
+            <img src="/images/offer_kindesstellung.jpg" alt="Yogatherapie Stellung des Kindes" loading="lazy" />
           </div>
         </div>
       </section>
 
-      <!-- Angebote -->
       <section class="section section-soft">
         <div class="container">
-          <div class="section-head">
+          <div class="section-head reveal">
             <h2>Angebote</h2>
           </div>
-          <div class="cards">
-            <article class="card">
-              <img src="/images/yoga_kurs.png" alt="Yoga Kurs Freiburg" />
-              <div class="card-body">
-                <h3>Yoga Kurs</h3>
-                <p>Ganzheitlicher Yoga-Kurs online und in Präsenz – mit monatlich wechselnden Themen.</p>
-                <a class="btn btn-orange btn-sm" href="/yoga-kurs/">Mehr erfahren</a>
-              </div>
-            </article>
-            <article class="card">
-              <img src="/images/offer_kinderyoga.jpg" alt="Eltern Kind Yogatherapie" />
-              <div class="card-body">
-                <h3>Eltern Kind Yogatherapie</h3>
-                <p>Verbindung stärken und gemeinsam ankommen – für Eltern und Kinder.</p>
-                <a class="btn btn-orange btn-sm" href="/eltern-kind-yoga/">Mehr erfahren</a>
-              </div>
-            </article>
-            <article class="card">
-              <img src="/images/offer_vorwaerts.jpg" alt="Yogatherapie und Körpertherapie" />
-              <div class="card-body">
-                <h3>Yogatherapie &amp; Körpertherapie</h3>
-                <p>1:1-Sessions für Beweglichkeit, Entspannung und spürbare Erleichterung.</p>
-                <a class="btn btn-orange btn-sm" href="/yogatherapie/">Mehr erfahren</a>
-              </div>
-            </article>
+          <div class="carousel reveal" data-carousel>
+            <div class="carousel-track">
+              <article class="card">
+                <img src="/images/yoga_kurs.png" alt="Yoga Kurs Freiburg" loading="lazy" />
+                <div class="card-body">
+                  <h3>Yoga Kurs</h3>
+                  <p>Ganzheitlicher Yoga-Kurs online und in Präsenz – mit monatlich wechselnden Themen.</p>
+                  <a class="btn btn-orange btn-sm" href="/yoga-kurs/">Mehr erfahren</a>
+                </div>
+              </article>
+              <article class="card">
+                <img src="/images/offer_kinderyoga.jpg" alt="Eltern Kind Yogatherapie" loading="lazy" />
+                <div class="card-body">
+                  <h3>Eltern Kind Yogatherapie</h3>
+                  <p>Verbindung stärken und gemeinsam ankommen – für Eltern und Kinder.</p>
+                  <a class="btn btn-orange btn-sm" href="/eltern-kind-yoga/">Mehr erfahren</a>
+                </div>
+              </article>
+              <article class="card">
+                <img src="/images/offer_vorwaerts.jpg" alt="Yogatherapie und Körpertherapie" loading="lazy" />
+                <div class="card-body">
+                  <h3>Yogatherapie &amp; Körpertherapie</h3>
+                  <p>1:1-Sessions für Beweglichkeit, Entspannung und spürbare Erleichterung.</p>
+                  <a class="btn btn-orange btn-sm" href="/yogatherapie/">Mehr erfahren</a>
+                </div>
+              </article>
+              <article class="card">
+                <img src="/images/offer_therapie.jpg" alt="Psychotherapie Freiburg" loading="lazy" />
+                <div class="card-body">
+                  <h3>Psychotherapie</h3>
+                  <p>Körperorientierte Psychotherapie – wenn Worte allein nicht reichen.</p>
+                  <a class="btn btn-orange btn-sm" href="/psychotherapie/">Mehr erfahren</a>
+                </div>
+              </article>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- Testimonials – fixed typo -->
-      <section class="section section-white">
+      <section class="section section-snail">
         <div class="container">
-          <div class="section-head">
+          <div class="section-head reveal">
             <h2>Liebevolle Kundenrezensionen</h2>
           </div>
-          <div class="testimonials">
+          <div class="testimonials reveal">
             <blockquote class="testimonial">
               <p>
                 „Wer sich selbst etwas Gutes tun möchte, ist bei Julia Simonelli an der absolut richtigen Adresse. Durch ihre
                 liebevolle, feinfühlige Art hilft sie einem dabei, voll und ganz bei sich selbst anzukommen.“
               </p>
-              <strong>Johanna F.</strong> · Körpertherapie
+              <div class="testimonial-meta">
+                <div class="avatar" aria-hidden="true">JF</div>
+                <div>
+                  <strong>Johanna F.</strong>
+                  <small>Körpertherapie</small>
+                </div>
+              </div>
             </blockquote>
             <blockquote class="testimonial">
               <p>
                 „Ich habe bei Julia einen Online-Yogakurs gemacht. Eine wunderbare Möglichkeit, vor allem wenn man Kinder hat,
                 zuhause Yoga zu praktizieren. Julias Kurse sind abwechslungsreich und wertschätzend.“
               </p>
-              <strong>T. D.</strong> · Online Yoga Kurs
+              <div class="testimonial-meta">
+                <div class="avatar" aria-hidden="true">TD</div>
+                <div>
+                  <strong>T. D.</strong>
+                  <small>Online Yoga Kurs</small>
+                </div>
+              </div>
             </blockquote>
             <blockquote class="testimonial">
               <p>
                 „Julia hat mit mir und unserer Tochter eine wunderschöne Mama-Tochter-Yoga-Stunde durchgeführt – ausgewogen,
                 klar und individuell an unseren Bedürfnissen ausgerichtet.“
               </p>
-              <strong>Anja B.</strong> · Kinder &amp; Teen Yoga
+              <div class="testimonial-meta">
+                <div class="avatar" aria-hidden="true">AB</div>
+                <div>
+                  <strong>Anja B.</strong>
+                  <small>Kinder &amp; Teen Yoga</small>
+                </div>
+              </div>
             </blockquote>
           </div>
         </div>
       </section>
 
-      <!-- About -->
-      <section class="section section-soft">
-        <div class="container about-split">
-          <img src="/images/about_julia.png" alt="Julia Simonelli, Founder" />
+      <section class="section section-white">
+        <div class="container about-split reveal">
+          <div class="about-photo">
+            <img src="/images/about_julia.png" alt="Julia Simonelli, Founder" loading="lazy" />
+          </div>
           <div>
             <p class="eyebrow">Founder</p>
             <h2>Julia Simonelli</h2>
@@ -151,15 +175,14 @@
         </div>
       </section>
 
-      <!-- Blog teaser -->
-      <section class="section section-white">
+      <section class="section section-soft">
         <div class="container">
-          <div class="section-head">
+          <div class="section-head reveal">
             <h2>Gerne teile ich mein Wissen über Yoga Freiburg &amp; Körpertherapie Freiburg mit Dir!</h2>
           </div>
-          <div class="cards">
+          <div class="cards reveal">
             <article class="card">
-              <img src="/images/blog_vorwaerts.jpg" alt="Kraft aufbauen mit Yoga" />
+              <img src="/images/blog_vorwaerts.jpg" alt="Kraft aufbauen mit Yoga" loading="lazy" />
               <div class="card-body">
                 <span class="tag">Yoga</span>
                 <h3>Wie Sie mit Ihrer Yoga-Praxis und eigener Körpertherapie Kraft aufbauen</h3>
@@ -167,7 +190,7 @@
               </div>
             </article>
             <article class="card">
-              <img src="/images/blog_ruecken.jpg" alt="Rückenschmerzen lindern" />
+              <img src="/images/blog_ruecken.jpg" alt="Rückenschmerzen lindern" loading="lazy" />
               <div class="card-body">
                 <span class="tag">Rücken</span>
                 <h3>Rückenschmerzen lindern – Was tun? – 3 Quick Tipps</h3>
@@ -175,7 +198,7 @@
               </div>
             </article>
             <article class="card">
-              <img src="/images/blog_atmung.jpg" alt="Zwerchfellatmung" />
+              <img src="/images/blog_atmung.jpg" alt="Zwerchfellatmung" loading="lazy" />
               <div class="card-body">
                 <span class="tag">Atmung</span>
                 <h3>Vorteile der Zwerchfellatmung für Entspannung und Vitalität</h3>
@@ -183,15 +206,14 @@
               </div>
             </article>
           </div>
-          <div class="cta-row">
+          <div class="cta-row reveal">
             <a class="btn btn-orange" href="/blog/">Zum Blog</a>
           </div>
         </div>
       </section>
 
-      <!-- Manifesto -->
       <section class="section section-white">
-        <div class="container">
+        <div class="container reveal">
           <p class="centered quote-sm" style="max-width: 780px; margin-bottom: 1.5rem;">
             „Das Leben fließt wie Wasser, stetig, wandelbar und voller Chancen zum Wachsen. Wer den Fluss annimmt, findet Ruhe,
             Klarheit und innere Stärke.“

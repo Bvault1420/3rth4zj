@@ -26,7 +26,6 @@ function renderHeader() {
         <img src="/images/logo.png" alt="Soma Yoga und Therapie Logo" width="64" height="64" />
         <span>
           <strong>Soma Yoga &amp; Therapie</strong>
-          <small>Praxis Freiburg &amp; Online</small>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menü öffnen">
@@ -39,7 +38,7 @@ function renderHeader() {
           <div class="dropdown">
             ${navLink('/angebote/', 'Alle Angebote')}
             ${navLink('/yoga-kurs/', 'Yoga Kurs Freiburg')}
-            ${navLink('/eltern-kind-yoga/', 'Eltern &amp; Kind Yogatherapie')}
+            ${navLink('/eltern-kind-yoga/', 'Yogatherapie für Eltern &amp; Kind')}
             ${navLink('/yogatherapie/', 'Yogatherapie &amp; Körpertherapie')}
             ${navLink('/psychotherapie/', 'Psychotherapie')}
           </div>
@@ -47,7 +46,7 @@ function renderHeader() {
         <div class="nav-item has-dropdown">
           <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">Soma Yoga &amp; Therapie Freiburg</button>
           <div class="dropdown">
-            ${navLink('/ueber-mich/', 'Soma Yoga &amp; Therapie')}
+            ${navLink('/ueber-mich/', 'Über mich')}
             ${navLink('/galerie/', 'Galerie')}
           </div>
         </div>
@@ -134,7 +133,8 @@ function enhanceForms() {
       event.preventDefault();
       const note = form.querySelector('.form-note') || document.createElement('p');
       note.className = 'form-note success';
-      note.textContent = 'Vielen Dank! Deine Nachricht wurde vorbereitet. Bitte sende sie zusätzlich per E-Mail an soma.yogaundtherapie@gmail.com – das Kontaktformular ist lokal als Demo aktiv.';
+      note.textContent =
+        'Vielen Dank! Deine Nachricht wurde vorbereitet. Bitte sende sie zusätzlich per E-Mail an soma.yogaundtherapie@gmail.com – das Kontaktformular ist lokal als Demo aktiv.';
       if (!form.contains(note)) form.appendChild(note);
       form.reset();
     });
@@ -147,7 +147,7 @@ function initCookieBanner() {
   banner.className = 'cookie-banner';
   banner.innerHTML = `
     <p>Diese Website speichert lokal nur deine Cookie-Zustimmung. Es werden keine Tracking-Cookies gesetzt.</p>
-    <button type="button" class="btn btn-primary btn-sm">Verstanden</button>
+    <button type="button" class="btn btn-orange btn-sm">Verstanden</button>
   `;
   document.body.appendChild(banner);
   banner.querySelector('button')?.addEventListener('click', () => {
@@ -156,9 +156,89 @@ function initCookieBanner() {
   });
 }
 
+function initReveal() {
+  const items = document.querySelectorAll('.reveal');
+  if (!items.length) return;
+  if (!('IntersectionObserver' in window)) {
+    items.forEach((el) => el.classList.add('is-visible'));
+    return;
+  }
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+  );
+  items.forEach((el) => io.observe(el));
+}
+
+function initCarousels() {
+  document.querySelectorAll('[data-carousel]').forEach((root) => {
+    const track = root.querySelector('.carousel-track');
+    const cards = [...track.children];
+    if (cards.length <= 3) return;
+
+    let index = 0;
+    const dots = document.createElement('div');
+    dots.className = 'carousel-dots';
+    const pages = Math.ceil(cards.length / 3);
+
+    const render = () => {
+      cards.forEach((card, i) => {
+        const pageStart = index * 3;
+        card.hidden = i < pageStart || i >= pageStart + 3;
+      });
+      dots.querySelectorAll('button').forEach((btn, i) => {
+        btn.classList.toggle('is-active', i === index);
+      });
+    };
+
+    for (let i = 0; i < pages; i += 1) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.setAttribute('aria-label', `Seite ${i + 1}`);
+      btn.addEventListener('click', () => {
+        index = i;
+        render();
+      });
+      dots.appendChild(btn);
+    }
+
+    const prev = document.createElement('button');
+    prev.className = 'carousel-nav prev';
+    prev.type = 'button';
+    prev.setAttribute('aria-label', 'Zurück');
+    prev.innerHTML = '‹';
+    prev.addEventListener('click', () => {
+      index = (index - 1 + pages) % pages;
+      render();
+    });
+
+    const next = document.createElement('button');
+    next.className = 'carousel-nav next';
+    next.type = 'button';
+    next.setAttribute('aria-label', 'Weiter');
+    next.innerHTML = '›';
+    next.addEventListener('click', () => {
+      index = (index + 1) % pages;
+      render();
+    });
+
+    root.append(prev, next, dots);
+    render();
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   renderHeader();
   renderFooter();
   enhanceForms();
   initCookieBanner();
+  initReveal();
+  initCarousels();
 });
